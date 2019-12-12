@@ -1,4 +1,3 @@
-# Home
 Welcome to the objectoriented wiki by shoval!
 In this project iv'e continued Ex0 . This Project have a few classes that all of them are implementing a function class. 
 
